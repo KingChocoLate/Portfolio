@@ -8,8 +8,9 @@ defineProps({
 
 const navItems = [
   { label: 'About', href: '#about' },
+  { label: 'Research', href: '#research' },
+  { label: 'Interests', href: '#interests' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' }
 ]
 </script>

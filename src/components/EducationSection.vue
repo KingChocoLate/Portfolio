@@ -12,11 +12,12 @@ defineProps({
     <div class="container education-card">
       <div class="section-heading">
         <p class="eyebrow">Education</p>
-        <h2>{{ education.degree }}</h2>
+        <h2>{{ education.school }}</h2>
       </div>
       <div class="education-info">
-        <p>{{ education.school }}</p>
-        <p>{{ education.status }} · {{ education.period }}</p>
+        <p>{{ education.degree }}</p>
+        <p>{{ education.status }}</p>
+        <p>Expected {{ education.expectedGraduation }} · GPA {{ education.gpa }}</p>
       </div>
       <div class="course-row">
         <span v-for="course in education.courses" :key="course">{{ course }}</span>

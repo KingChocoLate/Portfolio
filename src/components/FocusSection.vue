@@ -8,11 +8,11 @@ defineProps({
 </script>
 
 <template>
-  <section class="section-pad soft-section">
+  <section id="interests" class="section-pad">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">Career direction</p>
-        <h2>What I am working toward</h2>
+        <p class="eyebrow">Research interests</p>
+        <h2>What I want to explore</h2>
       </div>
       <div class="focus-grid">
         <article v-for="item in items" :key="item.title" class="focus-card">

@@ -12,12 +12,12 @@ defineProps({
     <div class="container contact-card">
       <div>
         <p class="eyebrow">Contact</p>
-        <h2>Let’s connect</h2>
-        <p>I am ready to learn, contribute carefully, and grow through real technical work.</p>
+        <h2>Get in touch</h2>
+        <p>I welcome conversations about computer vision and research internship opportunities.</p>
       </div>
       <div class="contact-actions">
         <a class="btn primary" :href="`mailto:${profile.email}`">{{ profile.email }}</a>
-        <a class="btn secondary" :href="`tel:${profile.phone}`">{{ profile.phone }}</a>
+        <a class="btn secondary" :href="profile.github" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </section>

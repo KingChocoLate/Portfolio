@@ -1,26 +1,26 @@
 # Sophat Odom Portfolio
 
-A clean Vue 3 + Vite portfolio website for a Computer Science student applying for AI/software engineering opportunities.
+My personal website, built with Vue 3 and Vite. It includes my computer vision research, interests, self-directed deep learning experiments and selected projects.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Build for deployment
+## Build
 
 ```bash
 npm run build
 ```
 
-## Main files
+For Vercel, use the default Vite settings.
 
-- `src/data/portfolio.js` — personal content, projects, skills, education
-- `src/components/` — reusable Vue sections
-- `src/styles/main.css` — global design and responsive layout
+## Structure
 
-## Deploy
+- `src/data/portfolio.js` — personal information, research and projects
+- `src/components/` — page sections
+- `src/styles/main.css` — design and responsive layout
 
-This project can be deployed to Vercel or Netlify. For Vercel, import the folder/repository and use the default Vite settings.
+The helmet detection comparison images are loaded from my public [research repository](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection).

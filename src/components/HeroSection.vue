@@ -13,18 +13,14 @@ defineProps({
   <section id="top" class="hero section-pad">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Open to AI / software engineering opportunities</p>
+        <p class="eyebrow">Looking for a research internship in 2027</p>
         <h1>{{ profile.name }}</h1>
         <p class="headline">{{ profile.headline }}</p>
         <p id="about" class="summary">{{ profile.summary }}</p>
 
-        <div class="fact-row">
-          <span v-for="fact in profile.quickFacts" :key="fact">{{ fact }}</span>
-        </div>
-
         <div class="hero-actions">
           <a class="btn primary" :href="`mailto:${profile.email}`">Email Me</a>
-          <a class="btn secondary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#research">My Research</a>
         </div>
       </div>
 
@@ -36,7 +32,8 @@ defineProps({
         </div>
         <div class="contact-mini">
           <a :href="`mailto:${profile.email}`">{{ profile.email }}</a>
-          <a :href="`tel:${profile.phone}`">{{ profile.phone }}</a>
+          <a :href="profile.github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a :href="profile.linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
       </aside>
     </div>

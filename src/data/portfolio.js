@@ -1,169 +1,114 @@
+const helmetRepo = 'https://github.com/KingChocoLate/Helmet_Motorcycle_Detection'
+const helmetImages = 'https://raw.githubusercontent.com/KingChocoLate/Helmet_Motorcycle_Detection/main/docs/helmet-study'
+
 export const profile = {
   name: 'Sophat Odom',
-
-  role: 'Year 4 Computer Science Student',
-
-  headline:
-    'Practical AI, computer vision, robotics, automation, and reliable software systems.',
-
+  role: 'Final-year Computer Science Student',
+  headline: 'Computer Vision & Visual Computing',
   location: 'Phnom Penh, Cambodia',
-
   email: 'sophatodom.88@gmail.com',
-
-  phone: '012 409 331',
-
+  github: 'https://github.com/KingChocoLate',
+  linkedin: 'https://www.linkedin.com/in/sophat-odom-64853b3b3/',
   summary:
-    'Year 4 Computer Science student at the Institute of Technology of Cambodia with strong interest in practical AI, computer vision, robotics, and automation. I am building my AI foundation through Python, PyTorch, and machine learning theory, supported by hands-on experience in backend systems, databases, DevOps, and team projects.',
+    'I am a fifth-year student at the Institute of Technology of Cambodia. I started learning deep learning on my own and built two image classification projects to put what I learned into practice. I later worked on motorcycle helmet detection during my internship. I am now working on pedestrian-path segmentation and exploring 3D computer vision.'
+}
 
-  quickFacts: [
-    'Year 4 CS Student',
-    'AI & Computer Vision Focus',
-    'PyTorch Self-Learning',
-    'Backend & DevOps Foundation'
-  ]
+export const research = {
+  helmet: {
+    title: 'Motorcycle helmet detection in Cambodian traffic',
+    subtitle: 'Research internship · Institute of Technology of Cambodia',
+    period: 'Jul – Sep 2026',
+    supervisor: 'NOU Sotheany',
+    question: 'Can a helmet detector trained in India work in Cambodian traffic?',
+    description:
+      'The model performed well on its original dataset, but struggled with local traffic images. I wanted to find out whether a small amount of Cambodian training data could help. I fine-tuned the model on 160 local images and compared the results on the same 600 evaluation images.',
+    scores: [
+      { label: 'Indian test set', value: '92.08%' },
+      { label: 'Cambodian test set', value: '41.13%' },
+      { label: 'After fine-tuning (Cambodia)', value: '58.69%' }
+    ],
+    images: [
+      { title: 'Before fine-tuning', src: `${helmetImages}/baseline.png`, alt: 'Baseline helmet and motorcycle detections at a Cambodian intersection', caption: '5 of 41 motorcycles matched · 0 of 40 helmets matched' },
+      { title: 'After fine-tuning', src: `${helmetImages}/tuned.png`, alt: 'Fine-tuned model predictions on the same Cambodian intersection', caption: '16 of 41 motorcycles matched · 6 of 40 helmets matched' }
+    ],
+    observation:
+      'The fine-tuned model found more motorcycles and helmets, but still missed most of the helmets in this scene. Across the evaluation set, it also missed roughly two-thirds of the uncovered heads.',
+    next:
+      'I would like to test smaller image crops to see whether they help with distant riders. Some camera locations appeared in more than one dataset split, so I would also test at new intersections.',
+    link: helmetRepo
+  },
+  segmentation: {
+    title: 'Pedestrian-path segmentation',
+    subtitle: 'LBE/JICA research project · Institute of Technology of Cambodia',
+    period: 'Oct 2026 – Present',
+    description:
+      'I am testing segmentation models and comparing their predictions with the existing model in our project. The goal is to distinguish areas that pedestrians can walk on from areas that may be risky or inaccessible.',
+    classes: [
+      { name: 'Walkable', examples: 'Sidewalks, pedestrian crossings' },
+      { name: 'Risky', examples: 'Roads, bike paths, ground' },
+      { name: 'Non-walkable', examples: 'Other areas' }
+    ],
+    note: 'The class grouping and model evaluation are still in progress.'
+  }
 }
 
 export const focusAreas = [
   {
-    title: 'AI & Computer Vision',
-    text:
-      'Building my AI foundation through Python, PyTorch, machine learning concepts, and an in-progress small computer vision project.'
+    title: 'Learning from limited data',
+    text: 'My helmet detection internship made me interested in how models behave when the training and target environments are different.'
   },
   {
-    title: 'Robotics & Automation',
-    text:
-      'Interested in learning how AI and software can support practical engineering, automation, and robotics-related systems.'
+    title: 'Understanding scenes',
+    text: 'I am interested in how segmentation can help a system understand its surroundings, especially from a pedestrian’s point of view.'
   },
   {
-    title: 'Software Systems',
-    text:
-      'Experienced with backend systems, databases, APIs, deployment, troubleshooting, and team-based academic projects.'
+    title: '3D computer vision',
+    text: 'I am currently learning about camera geometry, object pose estimation and 3D reconstruction. I want to understand how 2D images can be used to recover 3D structure.'
+  }
+]
+
+export const experiments = [
+  {
+    title: 'Tomato leaf disease classification',
+    subtitle: 'Single-label image classification',
+    description:
+      'After following a 25-hour deep learning bootcamp, I wanted to see whether I could build a complete training pipeline myself. I used 10 classes from PlantVillage, prepared the dataset, trained a classifier with a pretrained ResNet18 and evaluated it on a separate test set.',
+    learning:
+      'This was my first step toward understanding how data preparation, training, validation and prediction fit together. I also built a small Streamlit demo to try the model on uploaded images.',
+    stack: ['PyTorch', 'ResNet18', 'Streamlit'],
+    images: [
+      { src: '/experiments/accuracy_curve.png', alt: 'Training and validation accuracy over five epochs', caption: 'Training and validation accuracy' },
+      { src: '/experiments/confusion_matrix.png', alt: 'Confusion matrix for the ten tomato leaf classes', caption: 'Test-set confusion matrix' }
+    ]
+  },
+  {
+    title: 'Apple leaf disease classification',
+    subtitle: 'Multi-label image classification',
+    description:
+      'I wanted to go beyond predicting a single class per image. Using the Plant Pathology 2021 dataset, I built a multi-label classification pipeline with a pretrained EfficientNet-B4 to predict six possible labels.',
+    learning:
+      'I worked with multi-hot targets, sigmoid outputs, weighted binary cross-entropy and prediction thresholds. I used micro and macro F1 scores to evaluate the model and built another Streamlit demo.',
+    stack: ['PyTorch', 'EfficientNet-B4', 'Streamlit']
   }
 ]
 
 export const projects = [
   {
-    title: 'AI Computer Vision Mini Project',
-    subtitle: 'Ongoing / PyTorch Self-Learning',
-    period: '2026 - Ongoing',
-    description:
-      'An in-progress PyTorch-based computer vision mini project created to apply my AI learning in a more practical way. The project focuses on image classification workflow and understanding how models learn from visual data.',
-    points: [
-      'Practicing dataset preparation, image preprocessing, training loop setup, loss function, optimizer, model evaluation, and basic prediction testing.',
-      'Built as a small practical step toward AI use cases related to robotics, automation, and visual recognition systems.'
-    ],
-    stack: ['Python', 'PyTorch', 'torchvision', 'Computer Vision', 'Google Colab']
-  },
-
-  {
     title: 'NearMe Social',
-    subtitle: 'Project Lead / Full-Stack Academic Project',
-    period: '2026 - Present',
+    subtitle: 'Team lead · Full-stack academic project',
+    period: 'Mar – Jun 2026',
     link: 'https://nmsfrontend.vercel.app/',
     description:
-      'Developed a location-based social web app using Vue 3, NestJS, PostgreSQL, JWT, REST APIs, and Docker.',
-    points: [
-      'Led a 7-member team and contributed to backend structure, database design, admin features, deployment, and overall system flow.',
-      'Improved teamwork, task coordination, troubleshooting, and technical explanation through a real academic team project.'
-    ],
-    stack: ['Vue 3', 'NestJS', 'PostgreSQL', 'JWT', 'REST API', 'Docker']
-  },
-
-  {
-    title: 'DevOps & System Administration Practice',
-    subtitle: 'Academic Coursework',
-    period: '2025 - Present',
-    description:
-      'Practiced Linux service setup, database/web/FTP configuration, Docker, Kubernetes basics, Jenkins basics, GitHub Actions, and remote access testing.',
-    points: [
-      'Gained hands-on experience in deployment, containerization, troubleshooting, and maintaining software systems.',
-      'Learned how infrastructure, environment setup, and reliable deployment support real software projects.'
-    ],
-    stack: ['Linux', 'Docker', 'Kubernetes basics', 'Jenkins basics', 'GitHub Actions', 'MySQL']
-  }
-]
-
-export const skillGroups = [
-  {
-    title: 'AI & Data',
-    skills: [
-      'Python',
-      'PyTorch',
-      'Machine learning fundamentals',
-      'Basic deep learning concepts',
-      'Data preprocessing',
-      'Model training/evaluation',
-      'Computer vision basics'
-    ]
-  },
-  {
-    title: 'Frameworks & Development',
-    skills: [
-      'Vue 3',
-      'NestJS',
-      'Spring Boot',
-      'Flutter',
-      'REST API',
-      'JWT',
-      'GoRouter'
-    ]
-  },
-  {
-    title: 'Tools & Infrastructure',
-    skills: [
-      'PostgreSQL',
-      'MySQL/MariaDB',
-      'TypeORM',
-      'Linux',
-      'Docker',
-      'Kubernetes basics',
-      'Jenkins basics',
-      'GitHub Actions',
-      'Git/GitHub',
-      'Postman'
-    ]
-  },
-  {
-    title: 'Soft Skills',
-    skills: [
-      'Team leadership',
-      'Problem-solving',
-      'Technical explanation',
-      'Task coordination',
-      'Careful troubleshooting',
-      'Quick learning',
-      'Willingness to learn from real engineering work'
-    ]
-  },
-  {
-    title: 'Languages',
-    skills: [
-      'Khmer - Mother Tongue',
-      'English - Advanced',
-      'French - Basics'
-    ]
+      'A location-based social web application built by our team of seven students. I worked on the backend and database, and coordinated tasks between team members.',
+    stack: ['Vue 3', 'NestJS', 'PostgreSQL', 'Docker']
   }
 ]
 
 export const education = {
-  degree: 'Engineering Degree of Information and Communication',
-
+  degree: 'Engineering Degree in Information and Communication',
   school: 'Institute of Technology of Cambodia',
-
-  period: '2023 - Present',
-
-  status: 'Year 4 Student',
-
-  expectedGraduation: '2027',
-
-  gpa: '4.0',
-
-  courses: [
-    'Database Systems',
-    'Software Engineering',
-    'DevOps',
-    'System Administration',
-    'Web Development',
-    'Distributed Systems'
-  ]
+  status: 'Computer Science · Year 5',
+  expectedGraduation: 'July 2027',
+  gpa: '4.0/4.0',
+  courses: ['Artificial Intelligence', 'Image Processing', 'Data Mining', 'Natural Language Processing']
 }
