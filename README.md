@@ -1,26 +1,28 @@
-# Sophat Odom Portfolio
+# Sophat Odom
 
-My personal website, built with Vue 3 and Vite. It includes my computer vision research, interests, self-directed deep learning experiments and selected projects.
+My computer vision research and selected projects at the Institute of Technology of Cambodia. Built with Vue 3 and Vite.
 
 ## Run locally
+
+Use Node.js 22.12 or newer. From this directory, run
 
 ```bash
 npm ci
 npm run dev
 ```
 
-## Build
+## Production
 
 ```bash
 npm run build
+npm run preview
 ```
 
-For Vercel, use the default Vite settings.
+The production output is in `dist/`. On Vercel, use the Vite preset.
 
-## Structure
+## Updating the portfolio
 
-- `src/data/portfolio.js` — personal information, research and projects
-- `src/components/` — page sections
-- `src/styles/main.css` — design and responsive layout
-
-The helmet detection comparison images are loaded from my public [research repository](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection).
+- Profile links, detection results and project descriptions live in `src/data/portfolio.js`.
+- The introduction is in `src/components/HeroSection.vue`. Research descriptions are in `src/components/ResearchSection.vue`.
+- The public CV is `public/Sophat_Odom_CV.pdf`. Keep the filename when replacing it.
+- The comparison uses the [original internship figures](https://github.com/KingChocoLate/Helmet_Motorcycle_Detection/tree/main/docs/helmet-study). The segmentation views use two regions of the [proposed label illustration](https://github.com/KingChocoLate/KingChocoLate/tree/main/work/paths). All figures, fonts and the CV are served locally.

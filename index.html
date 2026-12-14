@@ -5,7 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Sophat Odom, final-year Computer Science student at ITC. Research in computer vision, helmet detection and pedestrian-path segmentation." />
     <title>Sophat Odom | Computer Vision</title>
-    <meta name="theme-color" content="#f7f4ef" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f6f6" />
+    <script>
+      // Apply a remembered choice before Vue loads to avoid a light flash.
+      (() => {
+        let mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        try {
+          const saved = localStorage.getItem('sophat-portfolio-theme')
+          if (saved === 'light' || saved === 'dark') mode = saved
+        } catch { /* Storage may be unavailable in embedded previews. */ }
+        document.documentElement.dataset.theme = mode
+        document.querySelector('meta[name="theme-color"]').content = mode === 'dark' ? '#19222b' : '#f4f6f6'
+      })()
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
