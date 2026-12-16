@@ -8,7 +8,7 @@ export const profile = {
   email: 'sophatodom.88@gmail.com',
   github,
   linkedin: 'https://www.linkedin.com/in/sophat-odom-64853b3b3/',
-  cv: '/Sophat_Odom_CV.pdf'
+  cv: '/Sophat_Odom_Research_CV.pdf'
 }
 
 export const research = {
