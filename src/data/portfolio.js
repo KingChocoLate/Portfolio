@@ -21,19 +21,19 @@ export const research = {
       title: 'Before',
       src: '/baseline.png',
       alt: 'YOLO11s predictions before fine-tuning at a crowded intersection in Cambodia',
-      caption: 'Matched 5 of 41 motorcycles and 0 of 40 helmets.'
+      caption: 'In this image, the model detected 5 of 41 motorcycles and 0 of 40 helmets.'
     },
     {
       title: 'After',
       src: '/tuned.png',
       alt: 'Predictions at the same intersection after fine-tuning on Cambodian images',
-      caption: 'Matched 16 of 41 motorcycles and 6 of 40 helmets.'
+      caption: 'In this image, the model detected 16 of 41 motorcycles and 6 of 40 helmets.'
     },
     {
       title: 'Ground truth',
       src: '/labelled.png',
       alt: 'Manually labeled motorcycles, helmets and uncovered heads at the intersection',
-      caption: 'The labels include 41 motorcycles and 40 helmets.'
+      caption: 'This image contains 41 labeled motorcycles and 40 labeled helmets.'
     }
   ],
   metrics: [
