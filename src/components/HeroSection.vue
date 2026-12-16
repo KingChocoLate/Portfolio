@@ -9,7 +9,7 @@ import { profile } from '../data/portfolio'
     <div class="wrap intro">
       <div class="identity">
         <h1 id="name">{{ profile.name }}</h1>
-        <p class="field">Computer Vision &amp; Visual Computing</p>
+        <p class="field">Computer Vision</p>
       </div>
       <figure class="portrait">
         <div class="photo"><img :src="portrait" width="1050" height="1380" :alt="profile.name" /></div>
