@@ -31,7 +31,8 @@ import FigureViewer from './FigureViewer.vue'
       <h2 class="ruled">Education</h2>
       <div class="degree">
         <h3>Institute of Technology of Cambodia</h3>
-        <p>Engineering Degree in Information and Communication, Computer Science</p>
+        <p>Engineering Degree in Information and Communication<br>
+        Major in Computer Science</p>
         <span>Expected July 2027</span>
       </div>
     </div>
