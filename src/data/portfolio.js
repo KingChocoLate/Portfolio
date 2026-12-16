@@ -47,7 +47,7 @@ export const projects = [
   {
     title: 'Tomato leaf classification',
     meta: 'ResNet18, PyTorch',
-    detail: 'I trained a classifier on 10 PlantVillage categories and used a confusion matrix to see which diseases it mixed up.',
+    detail: 'I trained a ResNet18 classifier on 10 tomato leaf categories from PlantVillage. On the test set, the model misclassified 15 late blight images as early blight.',
     link: learning + 'Image_Classification',
     plots: [
       { src: '/experiments/accuracy_curve.png', alt: 'Training and validation accuracy over five epochs' },
@@ -57,13 +57,13 @@ export const projects = [
   {
     title: 'Apple leaf classification',
     meta: 'EfficientNet-B4, PyTorch',
-    detail: 'An apple leaf can show several diseases at once. I trained a model with six outputs and used micro and macro F1 scores to evaluate it.',
+    detail: 'An apple leaf can show several diseases at once. I trained a multi-label classifier with six outputs and experimented with prediction thresholds to examine their effect on precision and recall.',
     link: learning + 'Multilabel_Classification'
   },
   {
     title: 'NearMe Social',
     meta: 'NestJS, PostgreSQL, Vue',
-    detail: 'I led a team of seven students building a location-based social app. I worked on the backend and database and coordinated the team’s tasks.',
+    detail: 'I led a seven-member team developing a location-based social application. I contributed to the backend and database design and coordinated the team’s work.',
     link: 'https://github.com/NearMe-Social/nms_backend'
   }
 ]
