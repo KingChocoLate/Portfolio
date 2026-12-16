@@ -29,14 +29,14 @@ const sketchAlt = 'Street sketch and proposed surface labels for pedestrian-path
         <figcaption aria-live="polite">{{ frame.caption }}</figcaption>
       </figure>
       <div class="study-copy">
-        <p>I tested a YOLO11s detector trained on Indian traffic, then fine-tuned it on 160 Cambodian images. I compared both versions on the same 600 Cambodian images.</p>
-        <p>Overall mAP50 rose from <strong>41.13% to 58.69%</strong>. The detector still missed about two in three uncovered heads.</p>
+        <p>I investigated whether a YOLO11s detector trained on Indian traffic images could generalize to Cambodian traffic. I fine-tuned the model on 160 Cambodian images and evaluated both versions on the same 600 images.</p>
+        <p>Overall mAP50 increased from <strong>41.13% to 58.69%</strong>. However, the fine-tuned model still missed about two in three uncovered heads.</p>
         <div class="links">
           <a :href="research.repo"><Github />View code</a>
           <details name="helmet-study">
             <summary>Study details <ChevronDown /></summary>
             <div class="more">
-              <p>My supervisor was NOU Sotheany at ITC. The model scored 92.08% mAP50 on its Indian test set. I used 40 Cambodian images for validation, separate from the training and evaluation images.</p>
+              <p>I conducted this study under the supervision of NOU Sotheany at ITC. The original model achieved 92.08% mAP50 on the Indian test set. For fine-tuning, I used 160 Cambodian images for training and 40 for validation, separate from the 600 evaluation images.</p>
               <table>
                 <caption>Cambodian evaluation set, 600 images</caption>
                 <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
@@ -47,7 +47,7 @@ const sketchAlt = 'Street sketch and proposed surface labels for pedestrian-path
                 </tbody>
               </table>
               <p>In the intersection example, blue boxes mark motorcycles with riders, green marks helmets and orange marks uncovered heads. Both predictions use a confidence threshold of 0.25.</p>
-              <p>Some camera locations appeared in multiple splits. I’d like to repeat the comparison at new intersections and test whether overlapping crops help the model find distant riders.</p>
+              <p>Some camera locations appeared in more than one data split. I would like to evaluate the model at new intersections to see how well it performs in unfamiliar traffic scenes.</p>
               <div class="links"><a :href="research.method">Method <ArrowUpRight /></a><a :href="research.results">Scores (CSV) <ArrowUpRight /></a></div>
             </div>
           </details>
