@@ -75,8 +75,8 @@ const sketchAlt = 'Street sketch and proposed surface labels for pedestrian-path
         </figcaption>
       </figure>
       <div class="study-copy">
-        <p>Does a model recognize a whole crossing or only its painted stripes? I’m comparing YOLO segmentation with our team’s existing model to see where their predictions differ.</p>
-        <p>I plan to measure how closely each surface class matches the reference masks, then inspect errors around curbs, crossings and obstacles.</p>
+        <p>Does a model recognize an entire zebra crossing or only its painted stripes? I fine-tuned YOLO26n and YOLO26s on WalkScapes and compared them at input sizes of 640 and 1024 pixels using the same validation images.</p>
+        <p>I also check how often each model labels risky areas as walkable. Next, I’ll compare the predictions with our team’s existing model and examine where they disagree.</p>
         <div class="links"><a :href="research.paths">Project notes <ArrowUpRight /></a></div>
       </div>
     </article>
