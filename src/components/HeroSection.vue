@@ -16,8 +16,8 @@ import { profile } from '../data/portfolio'
         <figcaption><MapPin />{{ profile.location }}</figcaption>
       </figure>
       <div class="bio">
-        <p>I’m a final-year computer science student at the <strong>Institute of Technology of Cambodia</strong>. During my internship, I worked on helmet detection in Cambodian traffic. I’m now comparing models that identify pedestrian paths.</p>
-        <p>I’m also learning camera geometry. I want to understand how to estimate an object’s 3D position and orientation from a single image.</p>
+        <p>I’m a final-year computer science student at the <strong>Institute of Technology of Cambodia</strong>. During my internship, I investigated how well a helmet detector trained on Indian traffic images performed in Cambodia. I’m currently working on pedestrian path segmentation as part of an LBE/JICA research project.</p>
+        <p>I’m interested in how an object’s 3D position and orientation can be estimated from a single image, particularly when only part of the object is visible.</p>
         <div class="links">
           <a :href="'mailto:' + profile.email"><Mail />Email</a>
           <a :href="profile.github"><Github />GitHub</a>
